@@ -25,4 +25,4 @@ https://texasproud.com/early-texas-history-timeline/
 19.	September 15, 1883 – The University of Texas opened its doors in Austin for its inaugural session. First courses were offered in the Academic Department and a Law Department.
 20.	January 20, 1891 – Based on a campaign platform calling for the regulation of railroads and big business, James Hogg too
 
-API For Events: (https://texashistory.unt.edu/api/)[https://texashistory.unt.edu/api/]
+API For Events: [https://texashistory.unt.edu/api/](https://texashistory.unt.edu/api/)
