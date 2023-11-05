@@ -1,5 +1,9 @@
 # 20 facts:
 
+
+https://timeline.knightlab.com/#make
+timeline spreadsheet: https://docs.google.com/spreadsheets/d/1D0m893M2wtgmfm8nNHBSESY4TxrtO7VvW-DHs345wSA/edit#gid=0
+
 sites: 
 https://texasproud.com/the-10-most-significant-events-in-texas-history/ 
 https://texasproud.com/early-texas-history-timeline/
